@@ -1,0 +1,11 @@
+{
+  "name": "Tooltip Photo",
+  "author": "ember_skyes",
+  "version": "1.0.0",
+  "description": "Displays the full photograph in the tooltip, especially compatible with the photo album mod",
+  "minInstallerVersion": "0.17.0",
+  "manifestVersion": 1,
+  "requires_hooks": [
+    "item.display_description"
+  ]
+}

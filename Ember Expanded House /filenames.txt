@@ -1,0 +1,9 @@
+in-game room references (teleportation, transitions, etc.), 
+player_home_lower_central_embr
+player_home_lower_east_embr
+player_home_lower_west_embr
+
+filenames
+rm_farmhouse_lower_embr.tmx
+rm_farmhouse_east_lower_embr.tmx
+rm_farmhouse_west_lower_embr.tmx

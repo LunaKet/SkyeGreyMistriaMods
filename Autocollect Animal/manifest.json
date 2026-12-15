@@ -1,0 +1,11 @@
+{
+  "name": "Autocollect Animal",
+  "author": "emberskyes",
+  "version": "1.0",
+  "description": "Automatically takes animals products and puts them in the nearest barn/coop chest",
+  "minInstallerVersion": "0.18.0",
+  "manifestVersion": 1,
+  "requires_hooks": [
+    "game.new_day"
+  ]
+}

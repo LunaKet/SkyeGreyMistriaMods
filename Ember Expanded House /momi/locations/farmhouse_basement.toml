@@ -1,0 +1,38 @@
+[player_home_lower_central_embr]
+	name = "Home, Lower Floor"
+	serializable = true
+	gm_room = "rm_farmhouse_lower_embr"
+	map_location = "farm"
+	building = "player_home"
+	lost_and_found = false
+	wall_shadows = 104
+
+	[player_home_lower_central_embr.music]
+		day = "Music/Location Tracks/Player Home Day"
+		night = "Music/Location Tracks/Player Home Night"
+		
+[player_home_lower_east_embr]
+	name = "Home, Lower Floor East"
+	serializable = true
+	gm_room = "rm_farmhouse_east_lower_embr"
+	map_location = "farm"
+	building = "player_home"
+	lost_and_found = false
+	wall_shadows = 104
+
+	[player_home_lower_east_embr.music]
+		day = "Music/Location Tracks/Player Home Day"
+		night = "Music/Location Tracks/Player Home Night"
+		
+[player_home_lower_west_embr]
+	name = "Home, Lower Floor West"
+	serializable = true
+	gm_room = "rm_farmhouse_west_lower_embr"
+	map_location = "farm"
+	building = "player_home"
+	lost_and_found = false
+	wall_shadows = 104
+
+	[player_home_lower_west_embr.music]
+		day = "Music/Location Tracks/Player Home Day"
+		night = "Music/Location Tracks/Player Home Night"

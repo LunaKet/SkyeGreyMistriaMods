@@ -1,0 +1,6 @@
+name = "Ember's Farm House Expanded"
+author = "ember_skyes"
+version = "0.5"
+description = "Adds basement to base house"
+minInstallerVersion = "0.18.0"
+requires_hooks = ["game.room_changed", "game.title_entered"]

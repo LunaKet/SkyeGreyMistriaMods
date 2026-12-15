@@ -1,0 +1,13 @@
+{
+  "name": "Date Photos For Each Season",
+  "author": "ember_skyes",
+  "version": "2.1",
+  "description": "Photos are now generated at each unique season (4x the photos)",
+  "minInstallerVersion": "0.18.0",
+  "manifestVersion": 2,
+  "requires_hooks": [
+    "date.begin",
+    "items.give",
+    "ui.item_node"
+  ]
+}
