@@ -1,6 +1,8 @@
 # SkyeGreyMistriaMods
- QoL and Expansion mods for the game "Fields of Mistria".
- Currently on hiatus while the newest update (1.0.9) is being handled.
+ Quality-of-Life and feature enhancement mods for the game "Fields of Mistria". Code-based tweaks on the vanilla game that improve the experience without significantly changing the difficulty.
+ **Currently on hiatus while the newest update (1.0.9) is being handled.**  
+
+ NO AI WAS USED IN ANY PART OF THE DEVELOPMENT PROCESS.  
 
  Download at https://www.nexusmods.com/profile/emberskyes
 
