@@ -1,6 +1,6 @@
 # SkyeGreyMistriaMods
- Quality-of-Life and feature enhancement mods for the game "Fields of Mistria". Code-based tweaks on the vanilla game that improve the experience without significantly changing the difficulty.
- **Currently on hiatus while the newest update (1.0.9) is being handled.**  
+ Quality-of-Life and feature enhancement mods for the game "Fields of Mistria". Code-based tweaks on the vanilla game that improve the experience without significantly changing the difficulty.  
+ **Hotfixed for Game Version 1.0.10 and MOMI 19.0 Beta 1**  
 
  NO AI WAS USED IN ANY PART OF THE DEVELOPMENT PROCESS.  
 
